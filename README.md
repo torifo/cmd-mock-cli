@@ -51,6 +51,7 @@ cmdock
 - インストールされる `cmdock` は lightweight bootstrapper です
 - 初回実行時に GitHub Release から対応バイナリを取得して実行します
 - 利用者が手動で `git clone` する必要はありません
+- Windows（x86_64）でもこの方法で入れられます
 
 一時実行だけなら以下でも使えます。
 
@@ -245,7 +246,7 @@ docker image ls                → correct (synonym accepted)
 
 ```bash
 cargo run                                          # 起動
-cargo test                                         # テスト (20件)
+cargo test                                         # テスト
 cargo clippy --all-targets --all-features -- -D warnings
 cargo fmt
 ```
@@ -258,4 +259,4 @@ cargo fmt
 ## Current Limitations
 
 - macOS 専用の問題セットはまだ Linux と共通です
-- 問題セットはまだ最小限です（shell 8問、docker 6問）
+- 問題セットはまだ最小限です

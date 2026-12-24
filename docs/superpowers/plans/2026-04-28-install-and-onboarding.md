@@ -28,7 +28,7 @@
 
 - [ ] **Step 1: Write install.sh**
 
-Create `/Users/akito-shoji/dev/cli/cmd-mock/install.sh`:
+Create `install.sh`:
 
 ```bash
 #!/bin/bash

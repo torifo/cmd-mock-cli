@@ -260,3 +260,7 @@ cargo fmt
 
 - macOS 専用の問題セットはまだ Linux と共通です
 - 問題セットはまだ最小限です
+
+## ライセンス
+
+[MIT License](LICENSE)
